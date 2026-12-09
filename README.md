@@ -48,10 +48,10 @@ Internet ── (WAN) ── SonicWall ── X0 ── trunk (porta 1) ── S
 
 - [x] Criar VLANs e zonas por setor
 - [x] Configurar trunk entre switch e firewall
-- [ ] Definir regras de acesso entre zonas
+- [x] Definir regras de acesso entre zonas
 - [ ] Isolar o Wi-Fi de visitantes (somente internet)
-- [ ] Monitorar firewall e switch com Zabbix/Grafana via SNMPv3
-- [ ] Endurecer o switch (desativar telnet, restringir trunk, desligar portas sem uso)
+- [x] Monitorar firewall e switch com Zabbix/Grafana via SNMPv3
+- [x] Endurecer o switch (desativar telnet, restringir trunk, desligar portas sem uso)
 
 ## Segurança
 
