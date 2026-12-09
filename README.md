@@ -62,7 +62,3 @@ Não versione credenciais. Use um gerenciador de senhas e, se necessário, um `.
 *.env
 credenciais*
 ```
-
-## Licença
-
-Defina a licença do repositório (por exemplo, MIT) conforme sua preferência.
